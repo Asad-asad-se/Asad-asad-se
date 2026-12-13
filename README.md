@@ -27,6 +27,16 @@ I build web apps and ship them to real users.
 
 ---
 
+### Team projects
+
+| Project | My part | Stack |
+| --- | --- | --- |
+| **[StackAtlas](https://github.com/Muhammad-Taha-Zahid/Stack_Atlas_DSA_Project)** · [live](https://ui-gamma-flax.vercel.app) | Search engine over ~100,000 Stack Exchange threads, built on the Brin and Page design. I built the inverted index, barrels with selective loading, the FastAPI wrapper, the React UI and the Docker deploy. | C++17, Python, FastAPI, React |
+| **[ConnectWise](https://github.com/Zakriya-Anjum/CN_ConnectWise_Project)** | Wi-Fi network selection that trusts old measurements less as they age. Simulation, experiments and 100+ tests. Co-author. | Python |
+| **[Tower Blaster](https://github.com/AbdulRaffayIrfan/tower-blaster-cpp)** | Desktop card game with a computer opponent. I worked on game logic, input validation and an AI edge case. | C++, Qt |
+
+---
+
 ### Tech
 
 **Languages:** C++, Java, JavaScript, Python, SQL
